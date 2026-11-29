@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: backend
+  profiles:
+    active: dev
+  mvc:
+    view:
+      prefix: /WEB-INF/views/
+      suffix: .jsp
