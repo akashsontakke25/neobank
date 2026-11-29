@@ -14,6 +14,6 @@
         <p class="success"><c:out value="${message}"/></p>
     </c:if>
 
-    <p><a href="/register">Create an account</a></p>
+        <p><a href="/login">Login</a> | <a href="/register">Create an account</a></p>
 </body>
 </html>

@@ -46,7 +46,6 @@ public class AuthController {
             return "register";
         }
 
-        redirect.addFlashAttribute("message", "Registration successful. Login will be added next.");
-        return "redirect:/";
+        return "redirect:/login?registered";
     }
 }
